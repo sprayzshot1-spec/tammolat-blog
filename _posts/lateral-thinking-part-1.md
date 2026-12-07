@@ -2,7 +2,7 @@
 title: "الجزء الأول: العقل والجمال | التفكير الجانبي"
 excerpt: "هل تشعر أنك فاشل في نظم التعليم والعمل؟ ربما أنت عبقري تفكير جانبي، يمتلك مفتاح الإبداع الحقيقي!"
 coverImage: "/assets/blog/lateral-thinking/thumbnail1.jpg"
-date: "2026-07-05T03:35:09.000Z"
+date: "2026-11-26T23:52:09.000Z"
 author:
   name: "أحمد شاكر"
   picture: "/images/logo.png"

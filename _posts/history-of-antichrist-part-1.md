@@ -2,7 +2,7 @@
 title: "الجزء الأول: فتنة المسيخ | تاريخ المسيخ الدجال"
 excerpt: "الدجال: هل هو واقع نعيشه أم نبوءة بعيدة؟ استكشف خيوط فتنته الكبرى، من جنوده السريين إلى المنتظر، برؤية شاملة تكشف ما لم يُقال."
 coverImage: "/assets/blog/history-of-antichrist/thumbnail1.jpg"
-date: "2026-06-30T03:35:18.000Z"
+date: "2026-11-21T23:52:18.000Z"
 author:
   name: "أحمد شاكر"
   picture: "/images/logo.png"

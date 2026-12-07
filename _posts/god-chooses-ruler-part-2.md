@@ -2,7 +2,7 @@
 title: "الجزء الثاني: الفيلسوف | عندما يختار الله الحاكم"
 excerpt: "من يحكمنا؟ هل رؤية أفلاطون للحاكم الحكيم أم المنهج الإلهي؟ اكتشف الفارق بينهما وكيف يختلفان عن الديمقراطية."
 coverImage: "/assets/blog/god-chooses-ruler/thumbnail2.jpg"
-date: "2026-07-02T03:32:12.000Z"
+date: "2026-11-23T23:49:12.000Z"
 author:
   name: "أحمد شاكر"
   picture: "/images/logo.png"

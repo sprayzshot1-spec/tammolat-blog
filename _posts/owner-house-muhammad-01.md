@@ -2,7 +2,7 @@
 title: "الجزء الأول | صاحب البيت اسمه محمد"
 excerpt: "# صاحب البيت اسمه محمد  *The Owner of the House Is Mohamed*  ماذا يحدث عندما يقضي الإنسان سنوات طويلة في البحث عن إجابات..."
 coverImage: "/assets/blog/owner-house-muhammad/thumbnail1.jpg"
-date: "2026-12-06T23:10:06.000Z"
+date: "2026-12-06T23:52:18.000Z"
 author:
   name: "أحمد شاكر"
   picture: "/images/logo.png"

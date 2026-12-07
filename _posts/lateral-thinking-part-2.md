@@ -2,7 +2,7 @@
 title: "الجزء الثاني: في الميزان المرض النفسي | التفكير الجانبي"
 excerpt: "عندما لا تكفي الأدوية.. اكتشف الأبعاد الروحانية الخفية للأمراض النفسية وكيف يغفلها الطب التقليدي."
 coverImage: "/assets/blog/lateral-thinking/thumbnail2.jpg"
-date: "2026-07-05T03:32:09.000Z"
+date: "2026-11-26T23:49:10.000Z"
 author:
   name: "أحمد شاكر"
   picture: "/images/logo.png"

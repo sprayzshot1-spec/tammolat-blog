@@ -2,7 +2,7 @@
 title: "الجزء الثالث: يوشع بن نون | تاريخ المسيخ الدجال"
 excerpt: "قصص لا تُصدق قادت بني إسرائيل: من معجزة يوشع وحصار أورشليم، لبطولة داود. هل ربط هرتزل هذه النبوءات بمستقبلهم؟ اكتشف!"
 coverImage: "/assets/blog/history-of-antichrist/thumbnail3.jpg"
-date: "2026-06-30T03:29:19.000Z"
+date: "2026-11-21T23:46:18.000Z"
 author:
   name: "أحمد شاكر"
   picture: "/images/logo.png"

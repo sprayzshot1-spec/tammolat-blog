@@ -2,7 +2,7 @@
 title: "الجزء التاسع: جندي الرعب | عوالم اياك نعبد واياك نستعين"
 excerpt: "هل الدعاء يكفي أم نحتاج F-35؟ يكشف المقال كيف تخلت الأمة عن 'جندي الرعب' وماذا يعني أن نكون في 'جحر الضب'."
 coverImage: "/assets/blog/eyaka-naaboud/thumbnail9.jpg"
-date: "2026-07-12T03:11:07.000Z"
+date: "2026-12-03T23:28:07.000Z"
 author:
   name: "أحمد شاكر"
   picture: "/images/logo.png"
