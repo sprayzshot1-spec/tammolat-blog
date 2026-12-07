@@ -894,6 +894,34 @@ export default function IndexMenu() {
                     </li>
                   </ul>
                 </li>
+                <li>
+                  <div className="font-semibold text-slate-700 dark:text-slate-300 mb-2">صاحب البيت اسمه محمد</div>
+                  <ul className="space-y-2 pr-4 border-r border-slate-200 dark:border-slate-700">
+                    <li>
+                      <Link 
+                        href="/posts/owner-house-muhammad-01" 
+                        className="text-slate-600 dark:text-slate-400 hover:text-blue-600 transition-colors text-sm" 
+                        onClick={() => setIsOpen(false)}
+                      >
+                        - الجزء الأول
+                      </Link>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <div className="font-semibold text-slate-700 dark:text-slate-300 mb-2">حائط الموت</div>
+                  <ul className="space-y-2 pr-4 border-r border-slate-200 dark:border-slate-700">
+                    <li>
+                      <Link 
+                        href="/posts/wall-of-death-01" 
+                        className="text-slate-600 dark:text-slate-400 hover:text-blue-600 transition-colors text-sm" 
+                        onClick={() => setIsOpen(false)}
+                      >
+                        - الجزء الأول: الساعة الثانية عشرة
+                      </Link>
+                    </li>
+                  </ul>
+                </li>
               </ul>
             </div>
           </div>
