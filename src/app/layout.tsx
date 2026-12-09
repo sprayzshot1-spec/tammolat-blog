@@ -1,6 +1,7 @@
 // src/app/layout.tsx
 import Footer from "@/app/_components/footer";
-import { CMS_NAME, HOME_OG_IMAGE_URL } from "@/lib/constants";
+import Header from "@/app/_components/header";
+import { HOME_OG_IMAGE_URL } from "@/lib/constants";
 import type { Metadata } from "next";
 import { Cairo } from "next/font/google";
 import cn from "classnames";
@@ -8,20 +9,20 @@ import { ThemeSwitcher } from "./_components/theme-switcher";
 import { Analytics } from "@vercel/analytics/next";
 import IndexMenu from "./_components/index-menu";
 import Script from "next/script";
-import Link from "next/link";
 
 import "./globals.css";
 
 const cairo = Cairo({ subsets: ["arabic"] });
 
-// SEO Settings
 export const metadata: Metadata = {
   metadataBase: new URL("https://ahmedshaker.org"),
-  title: `تأملات وسط الضباب | أحمد شاكر`,
-  description: `قراءة هادئة في زحام الحياة. مقالات فلسفية ودينية تسعى لإصلاح النفس والمجتمع بعيداً عن صخب اليوميات.`,
+  title: "تأملات وسط الضباب | أحمد شاكر",
+  description:
+    "قراءة هادئة في زحام الحياة. مقالات فلسفية ودينية تسعى لإصلاح النفس والمجتمع بعيداً عن صخب اليوميات.",
   openGraph: {
-    title: `تأملات وسط الضباب | أحمد شاكر`,
-    description: `قراءة هادئة في زحام الحياة. مقالات فلسفية ودينية تسعى لإصلاح النفس والمجتمع بعيداً عن صخب اليوميات.`,
+    title: "تأملات وسط الضباب | أحمد شاكر",
+    description:
+      "قراءة هادئة في زحام الحياة. مقالات فلسفية ودينية تسعى لإصلاح النفس والمجتمع بعيداً عن صخب اليوميات.",
     url: "https://ahmedshaker.org",
     siteName: "تأملات وسط الضباب",
     images: [
@@ -53,6 +54,7 @@ export default function RootLayout({
           src="https://www.googletagmanager.com/gtag/js?id=G-4N1F2F5R4R"
           strategy="afterInteractive"
         />
+
         <Script id="google-analytics" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
@@ -104,21 +106,13 @@ export default function RootLayout({
         <ThemeSwitcher />
         <IndexMenu />
 
+        {/* Global Header */}
+        <Header />
+
         {/* Main Content */}
-        <div className="min-h-screen">
-
-          {/* Participate Button */}
-<div className="w-full flex justify-end px-6 pt-5">
-  <Link
-    href="/participate"
-    className="ml-32 inline-flex items-center justify-center rounded-full bg-emerald-500 px-6 py-3 text-sm font-semibold text-white transition-all hover:bg-emerald-600 dark:bg-emerald-400 dark:text-slate-900 dark:hover:bg-emerald-300"
-  >
-    شاركنا
-  </Link>
-</div>
-
+        <main className="min-h-screen">
           {children}
-        </div>
+        </main>
 
         <Footer />
 
