@@ -5,6 +5,7 @@ import Link from 'next/link';
 
 export default function IndexMenu() {
   const [isOpen, setIsOpen] = useState(false);
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   useEffect(() => {
     if (isOpen) {
@@ -17,18 +18,65 @@ export default function IndexMenu() {
 
   return (
     <>
-      <button 
+      {/* زر الفهرس للكمبيوتر: يفتح الفهرس مباشرة */}
+      <button
         onClick={() => setIsOpen(true)}
-        className="fixed top-6 left-6 z-40 p-3 bg-white dark:bg-slate-800 text-slate-800 dark:text-white rounded-full shadow-lg border border-slate-200 dark:border-slate-700 hover:scale-105 transition-transform flex items-center gap-2 group"
+        className="hidden md:flex fixed top-6 left-6 z-40 p-3 bg-white dark:bg-slate-800 text-slate-800 dark:text-white rounded-full shadow-lg border border-slate-200 dark:border-slate-700 hover:scale-105 transition-transform items-center gap-2 group"
         title="فهرس المدونة"
+        aria-label="فتح فهرس المدونة"
       >
-        <span className="hidden md:block text-sm font-bold opacity-0 group-hover:opacity-100 transition-opacity absolute left-14 whitespace-nowrap bg-slate-800 text-white px-2 py-1 rounded">
+        <span className="text-sm font-bold opacity-0 group-hover:opacity-100 transition-opacity absolute left-14 whitespace-nowrap bg-slate-800 text-white px-2 py-1 rounded">
           الفهرس
         </span>
         <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
         </svg>
       </button>
+
+      {/* زر القائمة للموبايل */}
+      <button
+        onClick={() => setIsMobileMenuOpen((open) => !open)}
+        className="md:hidden fixed top-6 left-6 z-40 p-3 bg-white dark:bg-slate-800 text-slate-800 dark:text-white rounded-full shadow-lg border border-slate-200 dark:border-slate-700"
+        title="القائمة"
+        aria-label="فتح قائمة الموقع"
+        aria-expanded={isMobileMenuOpen}
+      >
+        <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+
+      {/* خلفية شفافة لإغلاق قائمة الموبايل عند الضغط خارجها */}
+      {isMobileMenuOpen && (
+        <button
+          className="md:hidden fixed inset-0 z-40 cursor-default"
+          onClick={() => setIsMobileMenuOpen(false)}
+          aria-label="إغلاق القائمة"
+        />
+      )}
+
+      {/* قائمة الموبايل: الفهرس والمشاركة */}
+      {isMobileMenuOpen && (
+        <div className="md:hidden fixed top-[76px] left-6 z-[55] w-48 bg-white dark:bg-slate-800 rounded-xl shadow-2xl border border-slate-200 dark:border-slate-700 p-3 flex flex-col gap-2">
+          <button
+            onClick={() => {
+              setIsMobileMenuOpen(false);
+              setIsOpen(true);
+            }}
+            className="w-full text-right px-4 py-3 rounded-lg text-slate-800 dark:text-white hover:bg-slate-100 dark:hover:bg-slate-700 font-semibold transition-colors"
+          >
+            ☰ الفهرس
+          </button>
+
+          <Link
+            href="/participate"
+            onClick={() => setIsMobileMenuOpen(false)}
+            className="w-full text-center px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold transition-colors"
+          >
+            شاركنا
+          </Link>
+        </div>
+      )}
 
       {isOpen && (
         <div 

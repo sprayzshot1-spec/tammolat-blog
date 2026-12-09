@@ -32,7 +32,7 @@ const Header = () => {
 
           <Link
             href="/participate"
-            className="shrink-0 inline-flex items-center justify-center rounded-full bg-emerald-500 px-5 md:px-7 py-3 text-sm md:text-base font-semibold text-white transition-all hover:bg-emerald-600 dark:bg-emerald-400 dark:text-slate-900 dark:hover:bg-emerald-300"
+            className="hidden md:inline-flex shrink-0 items-center justify-center rounded-full bg-emerald-500 px-5 md:px-7 py-3 text-sm md:text-base font-semibold text-white transition-all hover:bg-emerald-600 dark:bg-emerald-400 dark:text-slate-900 dark:hover:bg-emerald-300"
           >
             شاركنا
           </Link>
