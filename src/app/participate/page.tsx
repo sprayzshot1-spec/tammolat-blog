@@ -1,5 +1,4 @@
 //_Node.js_blog\tammolat-blog\src\app\participate
-
 import type { Metadata } from "next";
 import InquiryForm from "./inquiry-form";
 
@@ -11,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function ParticipatePage() {
   return (
-    <main className="min-h-screen px-4 py-12" dir="rtl">
+    <main className="min-h-screen overflow-x-clip px-4 py-12" dir="rtl">
       <div className="mx-auto max-w-3xl">
         <div className="mb-8 rounded-3xl bg-slate-900 px-7 py-10 text-white shadow-xl dark:bg-slate-800">
           <p className="mb-3 text-sm font-bold tracking-wide text-amber-300">تأملات وسط الضباب</p>

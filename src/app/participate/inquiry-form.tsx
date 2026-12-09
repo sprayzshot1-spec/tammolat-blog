@@ -1,5 +1,4 @@
 //_Node.js_blog\tammolat-blog\src\app\participate
-
 "use client";
 
 import { FormEvent, useState } from "react";
@@ -56,7 +55,7 @@ export default function InquiryForm() {
     "mt-2 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none transition focus:border-amber-600 focus:ring-2 focus:ring-amber-100 dark:border-slate-600 dark:bg-slate-900 dark:text-white";
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-5">
+    <form onSubmit={handleSubmit} className="relative space-y-5">
       <div className="grid gap-5 md:grid-cols-2">
         <label className="block text-sm font-bold text-slate-700 dark:text-slate-200">
           الاسم *
@@ -101,9 +100,12 @@ export default function InquiryForm() {
         />
       </label>
 
-      {/* Honeypot: should remain empty; hidden from ordinary visitors */}
-      <div aria-hidden="true" className="absolute -left-[10000px] top-auto h-px w-px overflow-hidden">
-        <label>اترك هذا الحقل فارغًا<input name="website" tabIndex={-1} autoComplete="off" /></label>
+      {/* Honeypot: مخفي بصريًا دون دفع العنصر خارج حدود الصفحة في RTL */}
+      <div aria-hidden="true" className="sr-only">
+        <label>
+          اترك هذا الحقل فارغًا
+          <input name="website" tabIndex={-1} autoComplete="off" />
+        </label>
       </div>
 
       {result && (
