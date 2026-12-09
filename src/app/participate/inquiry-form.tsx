@@ -2,7 +2,7 @@
 
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { FormEvent, useState } from "react";
 
 const categories = [
   ["question", "سؤال أو استفسار"],
