@@ -40,15 +40,29 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: "نوع المشاركة غير صالح." }, { status: 400 });
     }
 
-    const supabase = createClient(
-      process.env.NEXT_PUBLIC_SUPABASE_URL!,
-      process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
-      { auth: { persistSession: false, autoRefreshToken: false } }
-    );
+    const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
+    const supabaseServiceKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
+
+    if (!supabaseUrl || !supabaseServiceKey) {
+      console.error("Missing Supabase environment variables on server.");
+      return NextResponse.json({ error: "إعدادات الخادم غير مكتملة." }, { status: 500 });
+    }
+
+    const supabase = createClient(supabaseUrl, supabaseServiceKey, {
+      auth: { persistSession: false, autoRefreshToken: false },
+    });
 
     const { data, error } = await supabase
       .from("blog_inquiries")
-      .insert({ full_name, country, governorate, whatsapp, category, related_content, message })
+      .insert({
+        full_name,
+        country: country || null,
+        governorate: governorate || null,
+        whatsapp,
+        category,
+        related_content: related_content || null,
+        message,
+      })
       .select("id, created_at")
       .single();
 
