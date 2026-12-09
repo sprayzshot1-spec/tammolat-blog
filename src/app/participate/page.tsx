@@ -1,3 +1,5 @@
+//_Node.js_blog\tammolat-blog\src\app\participate
+
 import type { Metadata } from "next";
 import InquiryForm from "./inquiry-form";
 
