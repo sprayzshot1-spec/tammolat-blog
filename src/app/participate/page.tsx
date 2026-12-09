@@ -1,5 +1,5 @@
 //_Node.js_blog\tammolat-blog\src\app\participate
-
+import InquiryForm from "./inquiry-form";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -38,7 +38,9 @@ export default function ParticipatePage() {
             مكونات تفاعلية.
           </p>
         </div>
-
+<div className="mt-8 rounded-2xl border p-6">
+  <InquiryForm />
+</div>
       </div>
     </main>
   );
