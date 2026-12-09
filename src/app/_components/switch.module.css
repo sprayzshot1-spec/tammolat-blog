@@ -1,6 +1,9 @@
+
 .switch {
   all: unset;
   position: relative;
+  right: auto;
+  top: auto;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -13,6 +16,11 @@
   height: var(--size);
   width: var(--size);
   transition: all 0.3s ease-in-out 0s !important;
+}
+
+.switch:focus-visible {
+  outline: 2px solid #10b981;
+  outline-offset: 4px;
 }
 
 [data-mode="system"] .switch::after {
@@ -30,7 +38,7 @@
 }
 
 [data-mode="light"] .switch {
-  box-shadow: 0 0 50px 10px yellow;
+  box-shadow: 0 0 30px 5px yellow;
   background-color: yellow;
   border: 1px solid orangered;
 }
