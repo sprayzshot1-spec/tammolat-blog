@@ -1,14 +1,15 @@
 .switch {
   all: unset;
-  position: absolute;
-  right: 20px;
-  top: 70px;
-  display: inline-block;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
   color: currentColor;
   border-radius: 50%;
   border: 1px dashed currentColor;
   cursor: pointer;
-  --size: 24px;
+  --size: 28px;
   height: var(--size);
   width: var(--size);
   transition: all 0.3s ease-in-out 0s !important;

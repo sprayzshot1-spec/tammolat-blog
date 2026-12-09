@@ -5,7 +5,7 @@ import { HOME_OG_IMAGE_URL } from "@/lib/constants";
 import type { Metadata } from "next";
 import { Cairo } from "next/font/google";
 import cn from "classnames";
-import { ThemeSwitcher } from "./_components/theme-switcher";
+
 import { Analytics } from "@vercel/analytics/next";
 import IndexMenu from "./_components/index-menu";
 import Script from "next/script";
@@ -102,7 +102,7 @@ export default function RootLayout({
           "dark:bg-slate-900 dark:text-slate-400"
         )}
       >
-        <ThemeSwitcher />
+        
         <IndexMenu />
 
         <Header />
