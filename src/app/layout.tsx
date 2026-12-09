@@ -49,7 +49,6 @@ export default function RootLayout({
   return (
     <html lang="ar" dir="rtl" suppressHydrationWarning>
       <head>
-        {/* Google Analytics */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-4N1F2F5R4R"
           strategy="afterInteractive"
@@ -106,10 +105,8 @@ export default function RootLayout({
         <ThemeSwitcher />
         <IndexMenu />
 
-        {/* Global Header */}
         <Header />
 
-        {/* Main Content */}
         <main className="min-h-screen">
           {children}
         </main>
