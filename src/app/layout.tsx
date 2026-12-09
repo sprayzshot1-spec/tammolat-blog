@@ -108,7 +108,7 @@ export default function RootLayout({
         <div className="min-h-screen">
 
           {/* Participate Button */}
-<div className="w-full flex justify-end px-6 pt-15">
+<div className="w-full flex justify-end px-30 pt-5">
   <Link
     href="/participate"
     className="ml-16 inline-flex items-center justify-center rounded-full bg-emerald-500 px-6 py-3 text-sm font-semibold text-white transition-all hover:bg-emerald-600 dark:bg-emerald-400 dark:text-slate-900 dark:hover:bg-emerald-300"
