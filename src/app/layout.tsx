@@ -7,16 +7,16 @@ import cn from "classnames";
 import { ThemeSwitcher } from "./_components/theme-switcher";
 import { Analytics } from "@vercel/analytics/next";
 import IndexMenu from "./_components/index-menu";
-import Script from "next/script"; // 🔴 استدعاء مكون السكربت الذكي من Next.js
+import Script from "next/script";
+import Link from "next/link";
 
 import "./globals.css";
 
 const cairo = Cairo({ subsets: ["arabic"] });
 
-// 🔴 إضافة إعدادات الـ SEO المتقدمة للواتساب ومواقع التواصل
+// SEO Settings
 export const metadata: Metadata = {
-  // 🔴 هذا هو السطر الذهبي الذي سيحل مشكلة اختفاء الصور في تطبيقات التواصل
-  metadataBase: new URL("https://ahmedshaker.org"), 
+  metadataBase: new URL("https://ahmedshaker.org"),
   title: `تأملات وسط الضباب | أحمد شاكر`,
   description: `قراءة هادئة في زحام الحياة. مقالات فلسفية ودينية تسعى لإصلاح النفس والمجتمع بعيداً عن صخب اليوميات.`,
   openGraph: {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     siteName: "تأملات وسط الضباب",
     images: [
       {
-        url: HOME_OG_IMAGE_URL, 
+        url: HOME_OG_IMAGE_URL,
         width: 1200,
         height: 630,
         alt: "تأملات وسط الضباب - أحمد شاكر",
@@ -35,7 +35,6 @@ export const metadata: Metadata = {
     locale: "ar_EG",
     type: "website",
   },
-  // 🔴 إضافة كود إثبات الملكية الخاص بـ Google Search Console
   verification: {
     google: "rH0rvsLEackfLdBUqFkDZcDAzGto-Nmpp1OyEbXRO1M",
   },
@@ -49,8 +48,11 @@ export default function RootLayout({
   return (
     <html lang="ar" dir="rtl" suppressHydrationWarning>
       <head>
-        {/* 🔴 كود Google Analytics */}
-        <Script src="https://www.googletagmanager.com/gtag/js?id=G-4N1F2F5R4R" strategy="afterInteractive" />
+        {/* Google Analytics */}
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-4N1F2F5R4R"
+          strategy="afterInteractive"
+        />
         <Script id="google-analytics" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
@@ -92,14 +94,35 @@ export default function RootLayout({
         <meta name="theme-color" content="#000" />
         <link rel="alternate" type="application/rss+xml" href="/feed.xml" />
       </head>
+
       <body
-        className={cn(cairo.className, "dark:bg-slate-900 dark:text-slate-400")}
+        className={cn(
+          cairo.className,
+          "dark:bg-slate-900 dark:text-slate-400"
+        )}
       >
         <ThemeSwitcher />
-        <IndexMenu /> {/* 🔴 إضافة الفهرس الجانبي العائم هنا */}
-        <div className="min-h-screen">{children}</div>
+        <IndexMenu />
+
+        {/* Main Content */}
+        <div className="min-h-screen">
+
+          {/* Participate Button */}
+          <div className="w-full flex justify-end px-6 pt-5">
+            <Link
+              href="/participate"
+              className="inline-flex items-center justify-center rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition-all hover:bg-slate-700 dark:bg-slate-100 dark:text-slate-900 dark:hover:bg-white"
+            >
+              شاركنا
+            </Link>
+          </div>
+
+          {children}
+        </div>
+
         <Footer />
-        <Analytics /> {/* 🔴 تفعيل أداة التحليلات لترصد الزيارات في كل الصفحات */}
+
+        <Analytics />
       </body>
     </html>
   );
